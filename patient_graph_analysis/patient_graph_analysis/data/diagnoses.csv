@@ -1,0 +1,75 @@
+patient_id,diagnosis
+P001,Hypertension
+P001,Influenza
+P001,Tuberculosis
+P002,Diabetes
+P002,Arthritis
+P002,Hypertension
+P003,Heart Disease
+P004,Anemia
+P005,Diabetes
+P006,Influenza
+P006,Hypertension
+P006,Asthma
+P007,Tuberculosis
+P007,Asthma
+P008,Heart Disease
+P009,Arthritis
+P010,Hypertension
+P011,Diabetes
+P011,Influenza
+P012,Arthritis
+P013,Diabetes
+P013,Arthritis
+P013,Asthma
+P014,Hypertension
+P015,Tuberculosis
+P015,Hypertension
+P015,Arthritis
+P016,Hypertension
+P017,Diabetes
+P018,Anemia
+P018,Hypertension
+P018,Heart Disease
+P019,Diabetes
+P019,Influenza
+P019,Tuberculosis
+P020,Anemia
+P020,Hypertension
+P020,Heart Disease
+P021,Diabetes
+P021,Anemia
+P021,Hypertension
+P022,Diabetes
+P022,Heart Disease
+P023,Diabetes
+P024,Hypertension
+P024,Influenza
+P024,Anemia
+P025,Influenza
+P025,Asthma
+P025,Hypertension
+P026,Diabetes
+P027,Arthritis
+P027,Hypertension
+P028,Asthma
+P029,Hypertension
+P030,Tuberculosis
+P030,Arthritis
+P031,Asthma
+P031,Heart Disease
+P031,Hypertension
+P032,Influenza
+P033,Tuberculosis
+P033,Anemia
+P034,Anemia
+P035,Hypertension
+P035,Tuberculosis
+P036,Arthritis
+P036,Diabetes
+P036,Tuberculosis
+P037,Arthritis
+P038,Influenza
+P038,Anemia
+P039,Heart Disease
+P040,Tuberculosis
